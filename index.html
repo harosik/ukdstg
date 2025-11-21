@@ -1,0 +1,467 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="home-section" class="hero-section">
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-1 cursive-font" href="#">Savor</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item mx-3">
+                            <a class="nav-link fw-medium text-white active" href="#home-section">HOME</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link fw-medium text-white" href="#menu-section">MENU</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link fw-medium text-white" href="#about-section">ABOUT</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link fw-medium text-white" href="#book-table-section">BOOK TABLE</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link fw-medium text-white" href="#faq-section">FAQ</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav d-flex flex-row align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#signInModal">
+                                <i class="bi bi-box-arrow-in-right text-white fs-3 fw-bold"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item ms-3">
+                            <a href="#" class="btn btn-warning text-white py-2 px-5 rounded-pill">ORDER ONLINE</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators d-flex align-items-center">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active border border-0 rounded-circle me-2" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" class="border border-0 rounded-circle me-2" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" class="border border-0 rounded-circle me-2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-12 col-md-6 text-start">
+                                    <h1 class="display-5 fw-bold cursive-font">Delicious Food</h1>
+                                    <p class="fs-5">Experience the finest cuisine prepared by our master chefs with fresh ingredients.</p>
+                                    <a href="#menu-section" class="btn btn-warning text-light py-2 px-5 rounded-pill">Order Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-12 col-md-6 text-start">
+                                    <h1 class="display-5 fw-bold cursive-font">Fresh Ingredients</h1>
+                                    <p class="fs-5">We use only the freshest ingredients sourced from local farmers and suppliers.</p>
+                                    <a href="#menu-section" class="btn btn-warning text-light py-2 px-5 rounded-pill">View Menu</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-12 col-md-6 text-start">
+                                    <h1 class="display-5 fw-bold cursive-font">Perfect Ambiance</h1>
+                                    <p class="fs-5">Enjoy your meal in our beautifully designed restaurant with a cozy atmosphere.</p>
+                                    <a href="#book-table-section" class="btn btn-warning text-light py-2 px-5 rounded-pill">Book a Table</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-6 col-12">
+                <div class="card bg-dark text-white p-4 d-flex flex-column flex-md-row align-items-center">
+                    <div class="offer-image border border-warning border-5 rounded-circle overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Burger Offer" class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="ms-md-4 mt-4 mt-md-2 text-center text-md-start">
+                        <h3 class="cursive-font">Burger Special</h3>
+                        <h2 class="display-5 cursive-font">20% <span class="fs-5 text-white">Off</span></h2>
+                        <a href="#" class="btn btn-warning text-light py-2 px-4 rounded-pill mt-2">
+                            Order Now <i class="bi bi-basket3-fill fs-5 ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-12">
+                <div class="card bg-dark text-white p-4 d-flex flex-column flex-md-row align-items-center">
+                    <div class="offer-image border border-warning border-5 rounded-circle overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Pizza Offer" class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="ms-md-4 mt-4 mt-md-2 text-center text-md-start">
+                        <h3 class="cursive-font">Pizza Deal</h3>
+                        <h2 class="display-5 cursive-font">15% <span class="fs-5 text-white">Off</span></h2>
+                        <a href="#" class="btn btn-warning text-light py-2 px-4 rounded-pill mt-2">
+                            Order Now <i class="bi bi-basket3-fill fs-5 ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="menu-section">
+        <div class="container py-5">
+            <h2 class="text-center display-5 fw-bold cursive-font mb-4">Our Menu</h2>
+            <ul class="nav nav-pills justify-content-center mb-5 menu-nav" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4" id="pills-burger-tab" data-bs-toggle="pill" data-bs-target="#pills-burger" type="button" role="tab" aria-controls="pills-burger" aria-selected="true">Burgers</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="pills-pizza-tab" data-bs-toggle="pill" data-bs-target="#pills-pizza" type="button" role="tab" aria-controls="pills-pizza" aria-selected="false">Pizza</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="pills-pasta-tab" data-bs-toggle="pill" data-bs-target="#pills-pasta" type="button" role="tab" aria-controls="pills-pasta" aria-selected="false">Pasta</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-burger" role="tabpanel" aria-labelledby="pills-burger-tab" tabindex="0">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Classic Burger" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Classic Burger</h5>
+                                    <p class="card-text text-light">Juicy beef patty with fresh vegetables and special sauce.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$12.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="BBQ Burger" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">BBQ Burger</h5>
+                                    <p class="card-text text-light">Smoky BBQ sauce with crispy onion rings and cheddar.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$14.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Mushroom Swiss" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Mushroom Swiss</h5>
+                                    <p class="card-text text-light">Sautéed mushrooms with Swiss cheese and garlic aioli.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$15.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-pizza" role="tabpanel" aria-labelledby="pills-pizza-tab" tabindex="0">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Margherita Pizza" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Margherita Pizza</h5>
+                                    <p class="card-text text-light">Classic tomato sauce, fresh mozzarella, and basil.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$16.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1595708684082-a173bb3a06c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Pepperoni Pizza" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Pepperoni Pizza</h5>
+                                    <p class="card-text text-light">Spicy pepperoni with mozzarella and tomato sauce.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$18.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1627626775846-7cb1929c8c0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="BBQ Chicken Pizza" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">BBQ Chicken Pizza</h5>
+                                    <p class="card-text text-light">Grilled chicken, BBQ sauce, red onions, and cilantro.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$19.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-pasta" role="tabpanel" aria-labelledby="pills-pasta-tab" tabindex="0">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Spaghetti Carbonara" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Spaghetti Carbonara</h5>
+                                    <p class="card-text text-light">Creamy sauce with pancetta, eggs, and Parmesan cheese.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$14.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Fettuccine Alfredo" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Fettuccine Alfredo</h5>
+                                    <p class="card-text text-light">Rich cream sauce with Parmesan and black pepper.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$15.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card bg-light shadow-sm border-0 rounded-4 overflow-hidden">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1598866594230-a7c12756260f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Penne Arrabbiata" class="img-fluid">
+                                </div>
+                                <div class="card-body bg-dark text-white">
+                                    <h5 class="card-title fw-bold">Penne Arrabbiata</h5>
+                                    <p class="card-text text-light">Spicy tomato sauce with garlic and red chili flakes.</p>
+                                </div>
+                                <div class="card-footer bg-dark text-white d-flex justify-content-between align-items-center border-0">
+                                    <span class="fs-5">$13.99</span>
+                                    <button class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-basket3-fill fs-5 text-light"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mt-5">
+                <a href="#" class="btn btn-warning text-light py-2 px-5 rounded-pill">View More</a>
+            </div>
+        </div>
+    </section>
+    <section id="about-section" class="bg-dark text-white" style="min-height: 70vh;">
+        <div class="container py-5">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-6 text-center order-2 order-md-1">
+                    <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" class="img-fluid rounded-3" style="max-width: 400px;">
+                </div>
+                <div class="col-12 col-md-6 order-1 order-md-2">
+                    <h2 class="display-5 fw-bold cursive-font mb-4 text-center text-md-start">About Us</h2>
+                    <p class="mt-4">
+                        Welcome to Savor, where culinary excellence meets warm hospitality.
+                        Since 2010, we've been serving the finest dishes made from locally
+                        sourced ingredients. Our chefs combine traditional recipes with
+                        modern techniques to create unforgettable dining experiences.
+                    </p>
+                    <p>
+                        At Savor, we believe that great food brings people together.
+                        Whether you're joining us for a casual lunch, romantic dinner,
+                        or special celebration, we're committed to making your visit memorable.
+                    </p>
+                    <a href="#book-table-section" class="btn btn-warning py-2 px-5 text-light rounded-pill mt-3">Book a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="book-table-section">
+        <div class="container py-5">
+            <h2 class="text-center display-5 fw-bold cursive-font mb-4">Book A Table</h2>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-12 col-md-6 d-flex">
+                    <form class="w-100 h-100 d-flex flex-column justify-content-start">
+                        <div class="mb-3">
+                            <input type="text" class="form-control p-2" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control p-2" placeholder="Phone Number" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control p-2" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-select p-2" required>
+                                <option value="" disabled selected>Number of Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5+ People</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <input type="date" class="form-control p-2" required>
+                        </div>
+                        <button type="submit" class="btn btn-warning py-2 text-light rounded-pill mt-3">Book Now</button>
+                    </form>
+                </div>
+                <div class="col-12 col-md-6 d-flex">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.9503398796587!2d-73.9987994242494!3d40.723116071390615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598a4229f3a9%3A0x3bcba6fdcf83f17!2sRestaurant%20Row%2C%20New%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1698765432100!5m2!1sen!2s"
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="border-0 rounded-3 w-100 h-100">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="faq-section" class="bg-dark text-white">
+        <div class="container py-5">
+            <h2 class="text-center display-5 fw-bold cursive-font mb-4">Frequently Asked Questions</h2>
+            <div class="accordion accordion-flush" id="faqAccordion" data-bs-theme="dark">
+                <div class="accordion-item mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse1" aria-expanded="false" aria-controls="flush-collapse1">
+                            How do I place an order online?
+                        </button>
+                    </h2>
+                    <div id="flush-collapse1" class="accordion-collapse collapse" aria-labelledby="flush-heading1" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body rounded">
+                            You can place an order online through our website by selecting your items, adding them to cart, and proceeding to checkout. You'll need to provide your delivery address and payment information.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse2" aria-expanded="false" aria-controls="flush-collapse2">
+                            Do you offer vegetarian and vegan options?
+                        </button>
+                    </h2>
+                    <div id="flush-collapse2" class="accordion-collapse collapse" aria-labelledby="flush-heading2" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body rounded">
+                            Yes, we have a variety of vegetarian and vegan options clearly marked on our menu. Our chefs are happy to accommodate dietary restrictions with advance notice.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse3" aria-expanded="false" aria-controls="flush-collapse3">
+                            What are your opening hours?
+                        </button>
+                    </h2>
+                    <div id="flush-collapse3" class="accordion-collapse collapse" aria-labelledby="flush-heading3" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body rounded">
+                            We're open Monday to Thursday from 11:00 AM to 10:00 PM, Friday and Saturday from 11:00 AM to 11:00 PM, and Sunday from 12:00 PM to 9:00 PM.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse4" aria-expanded="false" aria-controls="flush-collapse4">
+                            Can I book a table in advance?
+                        </button>
+                    </h2>
+                    <div id="flush-collapse4" class="accordion-collapse collapse" aria-labelledby="flush-heading4" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body rounded">
+                            Absolutely! You can book a table through our website, by phone, or in person. We recommend booking in advance for weekends and special occasions.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-section bg-dark text-light">
+        <div class="container py-5">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4 mb-md-0 text-center">
+                    <h3 class="fw-bold cursive-font mb-3">Contact Us</h3>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>123 Restaurant Row, New York, NY</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i>info@savor.com</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 text-center">
+                    <h1 class="fw-bold cursive-font mb-3">Savor</h1>
+                    <p>Experience the finest dining with exceptional service and atmosphere.</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 text-center">
+                    <h3 class="fw-bold cursive-font mb-3">Opening Hours</h3>
+                    <p>Monday - Thursday: 11:00 AM - 10:00 PM</p>
+                    <p>Friday - Saturday: 11:00 AM - 11:00 PM</p>
+                    <p>Sunday: 12:00
